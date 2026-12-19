@@ -1,5 +1,23 @@
 # <a name="stardive"></a>![Stardive](docs/images/horizon.jpg)
 
+**Stardive — управление iPhone голосом.** Скажите, что нужно сделать, и помощник откроет приложение, нажмёт кнопки и введёт текст.
+
+Это форк [оригинального проекта Stardive](https://github.com/DanielOu1208/stardive) от [@DanielOu1208](https://github.com/DanielOu1208). В этом форке [@RadmirMoore](https://github.com/RadmirMoore) добавил краткую инструкцию на русском языке. Установочные файлы по ссылкам ниже опубликованы в исходном проекте.
+
+<details>
+<summary><strong>Как установить Stardive на iPhone — инструкция на русском</strong></summary>
+
+Для установки по инструкции разработчика понадобятся Mac с Xcode 27, учётная запись Apple и iPhone с iOS 27 или новее. Код открыт по [лицензии Apache 2.0](LICENSE). Запросы к модели оплачиваются по тарифам провайдера.
+
+1. **Скачайте оба файла** из [последнего релиза оригинального проекта](https://github.com/DanielOu1208/stardive/releases/latest). `Stardive.ipa` отвечает за голосовые команды, а `iCTRLUITests-Runner.ipa` — за чтение экрана и управление телефоном.
+2. **Проверьте файлы и установите их.** Сверьте контрольные суммы с [SHA256SUMS](https://github.com/DanielOu1208/stardive/releases/latest/download/SHA256SUMS). Подпишите оба файла своей учётной записью Apple, установите их и запустите Runner с Mac по [инструкции разработчика](https://github.com/DanielOu1208/stardive/releases/latest/download/INSTALL.md). Подтверждайте только те запросы на сопряжение, которые вы сами инициировали.
+3. **Настройте доступ к модели.** Создайте [ключ OpenRouter](https://openrouter.ai/settings/keys). В Stardive откройте Settings → API Keys → OpenRouter, вставьте ключ и нажмите Save Key. Для распознавания речи можно выбрать Apple Speech. Ключ Soniox в этом случае не нужен.
+4. **Попробуйте простую команду.** На разблокированном iPhone нажмите Talk и попросите открыть калькулятор и умножить пять на пять. [Посмотреть пример](docs/images/calculator.mp4).
+
+**Приватность.** Проект экспериментальный. Модель получает текст команды, снимок экрана и текст с него. Закройте приложения с личными данными и следите за действиями помощника. Кнопка Stop останавливает работу, но не отменяет уже выполненные действия.
+
+</details>
+
 <p align="center">
   <strong>Tell your iPhone what to do, and watch&nbsp;it&nbsp;happen.</strong>
 </p>
